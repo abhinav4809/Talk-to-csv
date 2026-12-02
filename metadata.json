@@ -1,0 +1,8 @@
+{
+  "name": "Talk to Your Data – Gemini Analytics Assistant",
+  "description": "Upload CSV and Excel datasets, ask questions in plain English, generate interactive charts, detect trends and anomalies, and create automated analytical reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
